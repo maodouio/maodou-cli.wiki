@@ -1,1 +1,1 @@
-[使用教学](https://github.com/maodouio/maodou-cli/wiki/%E4%BD%BF%E7%94%A8%E6%95%99%E5%AD%A6)
+[开发者使用文档](https://github.com/maodouio/maodou-cli/wiki/%E4%BD%BF%E7%94%A8%E6%95%99%E5%AD%A6)
